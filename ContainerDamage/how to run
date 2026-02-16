@@ -1,0 +1,6 @@
+cd "C:\Users\rosem\OneDrive\Desktop\damage detection\ContainerDamage"
+
+..\venv\Scripts\activate
+
+
+python -m streamlit run app.py
